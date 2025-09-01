@@ -37,7 +37,7 @@ docker run \
 [FrankenPHP](https://github.com/dunglas/frankenphp/blob/main/docs/compile.md)
 by yourself.
 
-Create the database (It uses a local SQLite database stored in `var/data.db`):
+Create the database (It uses a local SQLite database stored in `var/data_dev.db`):
 
 ```console
 docker exec -it FrankenPHP-demo php bin/console doctrine:migrations:migrate --no-interaction
